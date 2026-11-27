@@ -1,0 +1,4 @@
+Bluetooth transport: 32feet.NET (InTheHand.Net.Personal), NuGet package 32feet.NET 3.5.0.3.
+Authors: Alan McFarlane, Peter Foot and contributors.
+Package and licensing information: https://www.nuget.org/packages/32feet.NET/3.5.0.3
+Source: https://github.com/inthehand/32feet/tree/main/Legacy
